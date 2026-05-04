@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jarurat Care - Healthcare Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Healthcare Volunteer Registration</h2>
+        <form id="healthForm">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <select id="role">
+                <option value="Medical Support">Medical Support</option>
+                <option value="General Volunteer">General Volunteer</option>
+                <option value="Emergency Response">Emergency Response</option>
+            </select>
+            <textarea id="message" placeholder="Why do you want to join? (e.g. I want to help elderly people)"></textarea>
+            <button type="submit">Submit & Generate AI Summary</button>
+        </form>
+
+        <div id="aiResponse" class="hidden">
+            <h3>✨ AI Automation Summary</h3>
+            <p id="summaryText"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

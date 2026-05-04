@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; padding: 20px; }
+.container { background: white; padding: 30px; border-radius: 10px; box-shadow: 0px 4px 10px rgba(0,0,0,0.1); width: 100%; max-width: 400px; }
+h2 { color: #2c3e50; font-size: 20px; margin-bottom: 20px; }
+input, select, textarea { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+button { width: 100%; padding: 10px; background-color: #27ae60; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+button:hover { background-color: #219150; }
+#aiResponse { margin-top: 20px; padding: 15px; background: #e8f4fd; border-left: 5px solid #3498db; }
+.hidden { display: none; }
